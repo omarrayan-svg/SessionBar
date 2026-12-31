@@ -48,3 +48,7 @@ Plain Swift and AppKit, no dependencies. `./build.sh` builds the app. Run it wit
 To uninstall, turn off Open at Login, quit, and delete `~/Applications/SessionBar.app`.
 
 SessionBar is an unofficial project, not affiliated with Anthropic or Apple.
+
+## License
+
+[MIT](LICENSE)
